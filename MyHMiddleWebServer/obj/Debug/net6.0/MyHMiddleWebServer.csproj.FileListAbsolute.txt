@@ -1,0 +1,14 @@
+C:\Users\memme\source\repos\MyHMiddleWebServer\MyHMiddleWebServer\obj\Debug\net6.0\MyHMiddleWebServer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\memme\source\repos\MyHMiddleWebServer\MyHMiddleWebServer\obj\Debug\net6.0\MyHMiddleWebServer.AssemblyInfoInputs.cache
+C:\Users\memme\source\repos\MyHMiddleWebServer\MyHMiddleWebServer\obj\Debug\net6.0\MyHMiddleWebServer.AssemblyInfo.cs
+C:\Users\memme\source\repos\MyHMiddleWebServer\MyHMiddleWebServer\obj\Debug\net6.0\MyHMiddleWebServer.csproj.CoreCompileInputs.cache
+C:\Users\memme\source\repos\MyHMiddleWebServer\MyHMiddleWebServer\bin\Debug\net6.0\MyHMiddleWebServer.exe
+C:\Users\memme\source\repos\MyHMiddleWebServer\MyHMiddleWebServer\bin\Debug\net6.0\MyHMiddleWebServer.deps.json
+C:\Users\memme\source\repos\MyHMiddleWebServer\MyHMiddleWebServer\bin\Debug\net6.0\MyHMiddleWebServer.runtimeconfig.json
+C:\Users\memme\source\repos\MyHMiddleWebServer\MyHMiddleWebServer\bin\Debug\net6.0\MyHMiddleWebServer.dll
+C:\Users\memme\source\repos\MyHMiddleWebServer\MyHMiddleWebServer\bin\Debug\net6.0\MyHMiddleWebServer.pdb
+C:\Users\memme\source\repos\MyHMiddleWebServer\MyHMiddleWebServer\obj\Debug\net6.0\MyHMiddleWebServer.dll
+C:\Users\memme\source\repos\MyHMiddleWebServer\MyHMiddleWebServer\obj\Debug\net6.0\refint\MyHMiddleWebServer.dll
+C:\Users\memme\source\repos\MyHMiddleWebServer\MyHMiddleWebServer\obj\Debug\net6.0\MyHMiddleWebServer.pdb
+C:\Users\memme\source\repos\MyHMiddleWebServer\MyHMiddleWebServer\obj\Debug\net6.0\MyHMiddleWebServer.genruntimeconfig.cache
+C:\Users\memme\source\repos\MyHMiddleWebServer\MyHMiddleWebServer\obj\Debug\net6.0\ref\MyHMiddleWebServer.dll
